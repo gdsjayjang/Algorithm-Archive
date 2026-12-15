@@ -1,0 +1,5 @@
+N= int(input())
+Li = map(int, input().split())
+result = list(Li)
+v = int(input())
+print(result.count(v))
